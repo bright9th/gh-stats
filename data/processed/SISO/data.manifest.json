@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:00:59.185Z",
+  "generated_at": "2026-12-26T17:04:24.829Z",
   "datasets": {
     "branches": {
       "path": "../../data/processed/SISO/branches/current.json",
@@ -30,7 +30,7 @@
     "commits": {
       "path": "../../data/processed/SISO/commits/current.json",
       "queries": 9,
-      "sha256": "f7f1c1cbe9d5afcc2fcf518dba7febf30e65e95d5f224133cb272d0dd5daa4ec"
+      "sha256": "b9cca94d268e6c1f12daffbe281f41024a294961e3e1c0ea2328bd306c510c16"
     },
     "contributors": {
       "path": "../../data/processed/SISO/contributors/current.json",
@@ -40,7 +40,7 @@
     "deployments": {
       "path": "../../data/processed/SISO/deployments/current.json",
       "queries": 11,
-      "sha256": "bc23100478de14e0cc80bf490a8286d950aec7c6062cb0d0ea9c631da300d4d5"
+      "sha256": "fda1b9c9b0e831c6f4f5031c425d931b0cf145b465726c0b84764c0b55bbcd88"
     },
     "environments": {
       "path": "../../data/processed/SISO/environments/current.json",
@@ -70,7 +70,7 @@
     "issue-comments": {
       "path": "../../data/processed/SISO/issue-comments/current.json",
       "queries": 8,
-      "sha256": "cafe0512579ec49df1c316d4b6210bb1f003c3d45c9a2333c36f0d7d812aaaf1"
+      "sha256": "7d6542db923eb6aa6595908c631a9fcdcb8910b0d5556adc5bcc51d107a91fd6"
     },
     "issue-reactions": {
       "path": "../../data/processed/SISO/issue-reactions/current.json",
@@ -80,7 +80,7 @@
     "issues": {
       "path": "../../data/processed/SISO/issues/current.json",
       "queries": 8,
-      "sha256": "5eea626249bf95dde90f9b8187d4b5d03617281e48c61434a7803cd67329c456"
+      "sha256": "a40d5f8b24675fa3e804f699276e5c17ec18aa781c6518a8642c957ec70ac676"
     },
     "labels": {
       "path": "../../data/processed/SISO/labels/current.json",
@@ -95,7 +95,7 @@
     "milestones": {
       "path": "../../data/processed/SISO/milestones/current.json",
       "queries": 8,
-      "sha256": "98d34c0fd9069d97618dc9c775edd51d1d32765f8492424408bff0206158911c"
+      "sha256": "9f31822524a9d7bbed7aa79e08c9d816592e6fb5db85f853a8c682d1799b695d"
     },
     "organizations": {
       "path": "../../data/processed/SISO/organizations/current.json",
@@ -120,7 +120,7 @@
     "pull-requests": {
       "path": "../../data/processed/SISO/pull-requests/current.json",
       "queries": 8,
-      "sha256": "a51d298130d0164ad8cd3bfceda004386b16285bce773ef1b3a4058a64471894"
+      "sha256": "55967aceb9c92c29cc14e9d0f8946e335184a813e75af7a62682bd686bb82e9e"
     },
     "releases": {
       "path": "../../data/processed/SISO/releases/current.json",
@@ -130,12 +130,12 @@
     "repos": {
       "path": "../../data/processed/SISO/repos/current.json",
       "queries": 6,
-      "sha256": "807bd0c97032d4a6328ee26270c5a0926c26fe37bccf9fb5706ec45e289abf8c"
+      "sha256": "28ff9f30055b01abaa584ddf455d846be7e9814fadc179b75c79c35b4cfb4b5e"
     },
     "stars": {
       "path": "../../data/processed/SISO/stars/current.json",
       "queries": 6,
-      "sha256": "8620338e4d40170d30b29bf2dfe990c9d8c2b0dea0db5b16a0b7549ea48af2bd"
+      "sha256": "93e48ba2c7ed1d6baa03efad5b875a99d02021821854bba68fb64c7f6e052a41"
     },
     "tags": {
       "path": "../../data/processed/SISO/tags/current.json",
@@ -145,7 +145,7 @@
     "workflow-runs": {
       "path": "../../data/processed/SISO/workflow-runs/current.json",
       "queries": 11,
-      "sha256": "c2f6ccc83a9fe24ae32d99719b9263a5f14445f81c0c4c7925c0e62d3330962c"
+      "sha256": "8d9636707148325ae333869854be22d0d79c41f93b90176f9545c00c5e34863d"
     }
   }
 }
